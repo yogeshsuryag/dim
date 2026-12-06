@@ -6,6 +6,8 @@ import qs.Ui
 OmaIndicator {
   id: root
 
+  fontSize: 10
+
   property int reminderCount: 0
   property string tooltip: ""
 

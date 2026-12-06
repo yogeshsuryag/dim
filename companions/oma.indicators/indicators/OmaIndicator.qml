@@ -44,9 +44,11 @@ OmaIconButton {
   concealed: !effectiveActive && !inactiveRevealed
   interactive: belongsInBlock && (effectiveActive || indicatorBlock === "inactive" || inactiveRevealed)
   useActiveColor: false
-  maintainIndicatorReveal: indicatorBlock === "inactive"
+  // Match stock BarIndicator: hold reveal for both active and inactive blocks
+  // so turning something off doesn't make the icon vanish before inactive show.
+  maintainIndicatorReveal: indicatorBlock !== "single"
   revealHost: indicatorHost
-  fontSize: Style.font.caption
+  fontSize: 10
   horizontalMargin: 5
   verticalPadding: 5
   fixedWidth: vertical ? -1 : Style.bar.statusSlot
