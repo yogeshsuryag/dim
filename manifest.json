@@ -4,7 +4,7 @@
   "name": "Dim",
   "version": "1.2.0",
   "author": "Yogesh",
-  "description": "Dim every display in Omarchy with an adjustable black overlay, bar controls, and a CLI. Run this installer script after adding the plugin for full install : \"$HOME/.config/omarchy/plugins/oma.screendim/install\".",
+  "description": "Dim every display in Omarchy with an adjustable black overlay, bar controls, and a CLI. Compatible with Omarchy 4.5/4.6+. Run this installer script after adding the plugin for full install : \"$HOME/.config/omarchy/plugins/oma.screendim/install\".",
   "kinds": [
     "service"
   ],

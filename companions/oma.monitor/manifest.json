@@ -4,7 +4,7 @@
   "name": "Oma Monitor",
   "version": "1.1.0",
   "author": "Yogesh (adapted from Omarchy)",
-  "description": "Brightness and monitor controls with optional screen dim settings",
+  "description": "Brightness and monitor controls with optional screen dim settings. Compatible with Omarchy 4.5/4.6+.",
   "kinds": [
     "bar-widget"
   ],
@@ -16,7 +16,7 @@
   },
   "barWidget": {
     "displayName": "Monitor",
-    "description": "Brightness, screen dimming, and laptop display controls",
+    "description": "Brightness, screen dimming, and laptop display controls. Compatible with Omarchy 4.5/4.6+.",
     "category": "System",
     "allowMultiple": false,
     "defaultSection": "right"
