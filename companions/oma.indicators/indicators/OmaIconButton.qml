@@ -17,7 +17,7 @@ WidgetButton {
 
   labelVisible: false
   hasVisualContent: text !== "" || iconComponent !== null
-  fontSize: Style.bar.iconFont
+  fontSize: 10
   fixedWidth: vertical ? -1 : slotSize
   fixedHeight: vertical ? slotSize : -1
 

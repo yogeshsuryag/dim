@@ -17,7 +17,7 @@ omarchy plugin add https://github.com/yogeshsuryag/dim.git
 
 Wait for `Installed and enabled: oma.screendim, oma.monitor, oma.indicators.` before using Dim. The installer backs up your shell configuration and replaces the stock Monitor and Indicators widgets in their existing positions, preserving unrelated widgets and settings.
 
-Requires Omarchy Quattro with a running shell. The installer uses its existing `omarchy`, `omarchy-shell`, Bash, Git, `jq`, coreutils, and diffutils commands. No sudo is required. Installation changes only your user plugin directories, bar configuration, and `~/.local/bin/dim`.
+Compatible with Omarchy 4.5/4.6+. Requires a running shell. The installer uses its existing `omarchy`, `omarchy-shell`, Bash, Git, `jq`, coreutils, and diffutils commands. No sudo is required. Installation changes only your user plugin directories, bar configuration, and `~/.local/bin/dim`.
 
 ## Use
 

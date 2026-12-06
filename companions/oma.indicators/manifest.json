@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "id": "oma.indicators",
   "name": "Indicators",
-  "version": "1.1.0",
+  "version": "1.3.0",
   "author": "Yogesh (adapted from Omarchy)",
-  "description": "Manual state indicators",
+  "description": "Manual state indicators with screen dim. Compatible with Omarchy 4.5/4.6+.",
   "kinds": [
     "bar-widget"
   ],
@@ -13,7 +13,7 @@
   },
   "barWidget": {
     "displayName": "Indicators",
-    "description": "Manual state indicators",
+    "description": "Manual state indicators with screen dim. Compatible with Omarchy 4.5/4.6+.",
     "category": "Status",
     "allowMultiple": true,
     "schema": [
@@ -30,6 +30,11 @@
             "value": "PasswordlessSudo",
             "label": "Passwordless sudo",
             "description": "Warning while passwordless root access is enabled"
+          },
+          {
+            "value": "PasswordlessLogin",
+            "label": "Passwordless login",
+            "description": "Warning while passwordless disk unlock is enabled"
           },
           {
             "value": "ScreenRecording",
